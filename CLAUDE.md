@@ -34,3 +34,4 @@ One-page, fully responsive site. Vite + plain HTML/CSS/JS, deployed to GitHub Pa
   (25 JPGs, ~140 MB: "Leanne & Louis-*" shoot photos, five `PXL_*` phone photos, "Officiant Pic").
 - Download originals into `assets-source/` (git-ignored), only when needed for the design.
 - Commit only optimized, resized web versions (WebP/AVIF, several widths) and serve them responsively.
+  `node scripts/build-images.mjs` builds them; file names carry the real pixel width (e.g. `ll-848-960.avif`).

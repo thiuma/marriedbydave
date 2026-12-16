@@ -5,9 +5,94 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Dave Ball — Licensed Wedding Officiant</title>
     <meta name="description" content="Dave Ball, licensed wedding officiant in Toronto/GTA. Fully customized ceremonies that reflect your unique story." />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Caudex:ital,wght@0,400;0,700;1,400&family=Montserrat:ital,wght@0,400;0,500;0,600;1,400&family=Pinyon+Script&display=swap" rel="stylesheet" />
+    <link rel="canonical" href="https://marriedbydave.ca/" />
+
+    <!-- Icons -->
+    <link rel="icon" href="/favicon.ico" sizes="48x48" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <meta name="theme-color" content="#4b5b48" />
+
+    <!-- Link previews (Open Graph / social) -->
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://marriedbydave.ca/" />
+    <meta property="og:site_name" content="Weddings by Dave" />
+    <meta property="og:locale" content="en_CA" />
+    <meta property="og:title" content="Dave Ball — Licensed Wedding Officiant" />
+    <meta property="og:description" content="Dave Ball, licensed wedding officiant in Toronto/GTA. Fully customized ceremonies that reflect your unique story." />
+    <meta property="og:image" content="https://marriedbydave.ca/images/og-image.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="A bride throwing her arms up in celebration at the altar as Dave Ball and the groom cheer" />
+    <meta name="twitter:card" content="summary_large_image" />
+
+    <!-- Structured data: tells search engines who Dave is, where he works and what he offers -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "LocalBusiness",
+        "@id": "https://marriedbydave.ca/#business",
+        "name": "Weddings by Dave",
+        "description": "Dave Ball, licensed wedding officiant in Toronto/GTA. Fully customized ceremonies that reflect your unique story.",
+        "url": "https://marriedbydave.ca/",
+        "image": "https://marriedbydave.ca/images/og-image.jpg",
+        "logo": "https://marriedbydave.ca/apple-touch-icon.png",
+        "telephone": "+1-905-616-7678",
+        "email": "weddings@heydaveball.com",
+        "priceRange": "$500–$750 + HST",
+        "currenciesAccepted": "CAD",
+        "areaServed": [
+          { "@type": "City", "name": "Toronto" },
+          { "@type": "AdministrativeArea", "name": "Greater Toronto Area" }
+        ],
+        "founder": {
+          "@type": "Person",
+          "name": "Dave Ball",
+          "jobTitle": "Licensed Wedding Officiant",
+          "memberOf": { "@type": "Organization", "name": "Angels of the Earth Interfaith Community" }
+        },
+        "hasOfferCatalog": {
+          "@type": "OfferCatalog",
+          "name": "My services",
+          "itemListElement": [
+            {
+              "@type": "Offer",
+              "price": "750",
+              "priceCurrency": "CAD",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Full length ceremony",
+                "description": "The full package for those seeking a qualified officiant to guide them through the creation and facilitation of their individual wedding ceremony. Ceremonies typically run 15-30 minutes inclusive of readings, vows, and signing of marriage documentation."
+              }
+            },
+            {
+              "@type": "Offer",
+              "price": "600",
+              "priceCurrency": "CAD",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Pre-wedding signing",
+                "description": "For those looking to elope, or those interested in tying the knot without all the bells and whistles, this short ceremony checks all the legal boxes without sacrificing significance or emotion. Ceremonies are typically 10 minutes in length."
+              }
+            },
+            {
+              "@type": "Offer",
+              "price": "500",
+              "priceCurrency": "CAD",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Legal attending",
+                "description": "If you are interested in a friend or family member performing the ceremony, I am available to be present and support you by facilitating the legal elements of the marriage in three moments: statements, licence signing, and announcement."
+              }
+            }
+          ]
+        }
+      }
+    </script>
+
+    <!-- Fonts are self-hosted (src/styles/fonts.css); preload the two the first screen needs -->
+    <link rel="preload" href="/fonts/caudex-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="/fonts/montserrat-latin-500-normal.woff2" as="font" type="font/woff2" crossorigin />
     <link rel="stylesheet" href="/src/styles/main.css" />
   </head>
   <body>
@@ -24,7 +109,11 @@
       <!-- Hero -->
       <section class="hero" aria-labelledby="tagline">
         <div class="hero__photo" data-tone="dark">
-          <img class="photo" src="/images/ll-848-2000.jpg" srcset="/images/ll-848-1000.jpg 1000w, /images/ll-848-2000.jpg 2000w" sizes="100vw" alt="A bride throwing her arms up in celebration at the altar as Dave Ball and the groom cheer" fetchpriority="high" />
+          <picture>
+            <source type="image/avif" srcset="/images/ll-848-480.avif 480w, /images/ll-848-720.avif 720w, /images/ll-848-960.avif 960w, /images/ll-848-1280.avif 1280w, /images/ll-848-1600.avif 1600w, /images/ll-848-2000.avif 2000w" sizes="100vw" />
+            <source type="image/webp" srcset="/images/ll-848-480.webp 480w, /images/ll-848-720.webp 720w, /images/ll-848-960.webp 960w, /images/ll-848-1280.webp 1280w, /images/ll-848-1600.webp 1600w, /images/ll-848-2000.webp 2000w" sizes="100vw" />
+            <img src="/images/ll-848-1280.jpg" srcset="/images/ll-848-480.jpg 480w, /images/ll-848-720.jpg 720w, /images/ll-848-960.jpg 960w, /images/ll-848-1280.jpg 1280w, /images/ll-848-1600.jpg 1600w, /images/ll-848-2000.jpg 2000w" sizes="100vw" class="photo" width="1333" height="2000" alt="A bride throwing her arms up in celebration at the altar as Dave Ball and the groom cheer" fetchpriority="high" />
+          </picture>
         </div>
         <div class="tagline" data-tone="light">
           <h1 class="tagline__text" id="tagline">Weddings by Dave</h1>
@@ -50,7 +139,11 @@
           <p class="about__body">It’s an honour to be considered to be your legal officiant for this rare occasion. With fully customized ceremonies that reflect your unique story, my mission is to highlight that special thing that brings the two of you together, and to facilitate sharing that singular connection with your community. As an Accredited Interfaith Official, I believe that love is love, and I specialize in weddings that blend each couple’s unique backgrounds and traditions - faith or no faith. Co-creating a ceremony with me is about centering you, your story, and - dare I say - having fun along the way.</p>
         </div>
         <figure class="about__portrait">
-          <img class="photo" src="/images/pxl-180407131-1000.jpg" srcset="/images/pxl-180407131-1000.jpg 1000w, /images/pxl-180407131-2000.jpg 2000w" sizes="(max-width: 760px) 100vw, 600px" alt="Portrait of Dave Ball smiling" loading="lazy" />
+          <picture>
+            <source type="image/avif" srcset="/images/pxl-180407131-480.avif 480w, /images/pxl-180407131-720.avif 720w, /images/pxl-180407131-960.avif 960w, /images/pxl-180407131-1200.avif 1200w" sizes="(max-width: 760px) calc(100vw - 48px), (max-width: 1100px) 44vw, 600px" />
+            <source type="image/webp" srcset="/images/pxl-180407131-480.webp 480w, /images/pxl-180407131-720.webp 720w, /images/pxl-180407131-960.webp 960w, /images/pxl-180407131-1200.webp 1200w" sizes="(max-width: 760px) calc(100vw - 48px), (max-width: 1100px) 44vw, 600px" />
+            <img src="/images/pxl-180407131-960.jpg" srcset="/images/pxl-180407131-480.jpg 480w, /images/pxl-180407131-720.jpg 720w, /images/pxl-180407131-960.jpg 960w, /images/pxl-180407131-1200.jpg 1200w" sizes="(max-width: 760px) calc(100vw - 48px), (max-width: 1100px) 44vw, 600px" class="photo" width="1500" height="2000" alt="Portrait of Dave Ball smiling" loading="lazy" decoding="async" />
+          </picture>
         </figure>
       </section>
 
@@ -123,13 +216,21 @@
           </figure>
         </div>
         <figure class="quote-panel__photo">
-          <img class="photo" src="/images/ll-783-1000.jpg" srcset="/images/ll-783-1000.jpg 1000w, /images/ll-783-2000.jpg 2000w" sizes="(max-width: 760px) 100vw, 580px" alt="The bride at the altar with Dave Ball during the ceremony" loading="lazy" />
+          <picture>
+            <source type="image/avif" srcset="/images/ll-783-480.avif 480w, /images/ll-783-720.avif 720w, /images/ll-783-960.avif 960w, /images/ll-783-1200.avif 1200w" sizes="(max-width: 760px) calc(100vw - 48px), (max-width: 1100px) 42vw, 580px" />
+            <source type="image/webp" srcset="/images/ll-783-480.webp 480w, /images/ll-783-720.webp 720w, /images/ll-783-960.webp 960w, /images/ll-783-1200.webp 1200w" sizes="(max-width: 760px) calc(100vw - 48px), (max-width: 1100px) 42vw, 580px" />
+            <img src="/images/ll-783-960.jpg" srcset="/images/ll-783-480.jpg 480w, /images/ll-783-720.jpg 720w, /images/ll-783-960.jpg 960w, /images/ll-783-1200.jpg 1200w" sizes="(max-width: 760px) calc(100vw - 48px), (max-width: 1100px) 42vw, 580px" class="photo" width="1333" height="2000" alt="The bride at the altar with Dave Ball during the ceremony" loading="lazy" decoding="async" />
+          </picture>
         </figure>
       </section>
 
       <!-- Booking -->
       <section class="booking" data-tone="dark" id="contact" aria-labelledby="booking-title">
-        <img class="photo booking__bg" src="/images/ll-758-2000.jpg" srcset="/images/ll-758-1000.jpg 1000w, /images/ll-758-2000.jpg 2000w" sizes="100vw" alt="" loading="lazy" />
+        <picture>
+          <source type="image/avif" srcset="/images/ll-758-960.avif 960w, /images/ll-758-1440.avif 1440w, /images/ll-758-1920.avif 1920w, /images/ll-758-2560.avif 2560w" sizes="(orientation: portrait) 150vh, 100vw" />
+          <source type="image/webp" srcset="/images/ll-758-960.webp 960w, /images/ll-758-1440.webp 1440w, /images/ll-758-1920.webp 1920w, /images/ll-758-2560.webp 2560w" sizes="(orientation: portrait) 150vh, 100vw" />
+          <img src="/images/ll-758-1440.jpg" srcset="/images/ll-758-960.jpg 960w, /images/ll-758-1440.jpg 1440w, /images/ll-758-1920.jpg 1920w, /images/ll-758-2560.jpg 2560w" sizes="(orientation: portrait) 150vh, 100vw" class="photo booking__bg" width="2000" height="1333" alt="" loading="lazy" decoding="async" />
+        </picture>
         <div class="booking__content">
           <h2 class="label booking__lead" id="booking-title">Book a free consultation</h2>
           <a class="booking__email" href="mailto:weddings@heydaveball.com?subject=Inquiry%20for%20wedding%20officiant&amp;body=Hi%20Dave%2C%0A%0A%5BA%20few%20lines%20about%20the%20two%20of%20you%3A%20your%20names%2C%20your%20date%20and%20where%20you%27re%20celebrating%2C%20roughly%20how%20many%20guests%20you%27re%20expecting%2C%20and%20which%20service%20you%20have%20in%20mind.%20Anything%20about%20your%20story%2C%20traditions%20or%20the%20feel%20you%20want%20for%20the%20ceremony%20is%20welcome%20too.%5D%0A%0AThank%20you%21">weddings@heydaveball.com</a>

@@ -19,7 +19,8 @@ npm run dev
 index.html            The one-pager's markup
 src/styles/main.css   Design tokens, base styles and section styles
 src/main.js           Scripts (interactions and animations come later)
-public/               Static assets copied as-is (images, fonts, favicon)
+public/               Static assets copied as-is (images, fonts, favicons, robots.txt, sitemap.xml)
+scripts/build-images.mjs  Rebuilds public/images (AVIF/WebP/JPEG) from assets-source/
 ```
 
 ## Deploying
